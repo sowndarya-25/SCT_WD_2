@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #726fce 10%, #aab2fd 100%);
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stopwatch-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.background-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('stopwatch.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  filter: brightness(0.4) contrast(1.1);
+  z-index: -1;
+}
+
+.stopwatch-outer {
+  position: relative;
+  width: 370px;
+  height: 370px;
+  background: radial-gradient(circle at 60% 40%, #fffbe6 60%, #f8d777 85%, #ba990c 100%);
+  border-radius: 50%;
+  box-shadow: 0 10px 40px #ba990c55, 0 4px 40px #fff9cd77, 0 1px 15px #89701280 inset;
+  border: 8px solid #e9d056;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stopwatch-crown {
+  position: absolute;
+  top: -42px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 54px;
+  height: 35px;
+  border-radius: 28px 28px 14px 14px;
+  background: radial-gradient(circle at 70% 35%, #fffbe6 45%, #bfa43a 90%);
+  border: 4px solid #bfa43a;
+  box-shadow: 0 2px 15px #e6c760a5;
+  z-index: 1;
+}
+.stopwatch-title {
+  position: absolute;
+  top: 10px; 
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #bfa43a;
+  text-shadow: 0 2px 8px #f5e486bb, 1px 1px 0px #fffbe6;
+  letter-spacing: 2px;
+  background: rgba(255, 255, 205, 0.37);
+  border-radius: 10px;
+  padding: 2px 16px;
+  z-index: 5;
+  user-select: none;
+  border: 2px solid #f5e486bb;
+}
+.stopwatch-inner {
+  width: 82%;
+  height: 82%;
+  background: radial-gradient(ellipse at 65% 30%, #f5e486 68%, #fdf2c7 100%);
+  border-radius: 50%;
+  box-shadow: 0 2px 6px #bfa43a77 inset, 0 0.5px 2px #fff9cdf7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  justify-content: flex-start;
+  padding-top: 38px;
+}
+
+.stopwatch-display {
+  margin: 18px 0 0 0;
+  background: rgba(255,224,140,0.3);
+  padding: 1rem 1.2rem;
+  border-radius: 1.2rem;
+  font-size: 2.1rem;
+  font-weight: bold;
+  color: #866700;
+  box-shadow: 0 1px 8px #e9d05644;
+  letter-spacing: 2px;
+  user-select: none;
+}
+
+.stopwatch-controls {
+  margin: 23px 0 12px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px 16px;
+  width: 94%;
+  justify-items: center;
+}
+
+.stopwatch-controls button {
+  background: linear-gradient(90deg, #fffbe6 0%, #e9d056 50%, #bfa43a 100%);
+  color: #735a1b;
+  border: none;
+  border-radius: 18px;
+  font-size: 1.09rem;
+  font-weight: 600;
+  padding: 0.6rem 1.1rem;
+  box-shadow: 0 2px 9px #fdeaa844;
+  cursor: pointer;
+  transition: background 0.21s, color 0.21s, transform 0.15s;
+  letter-spacing: 1px;
+}
+
+.stopwatch-controls button:disabled {
+  background: #faefc3;
+  color: #b8a974;
+  cursor: not-allowed;
+}
+
+.stopwatch-controls button:hover:not(:disabled) {
+  background: #e9ce16;
+  color: #a97c0b;
+  transform: scale(1.06);
+}
+
+.laps {
+  list-style: none;
+  margin: 7px 0 0 0;
+  padding: 0;
+  max-height: 70px;
+  width: 94%;
+  overflow-y: auto;
+  background: none;
+}
+.laps li {
+  font-size: 1rem;
+  color: #7b6705;
+  background: rgba(255, 255, 205, 0.94);
+  margin-bottom: 0.23rem;
+  padding: 0.27rem 0.6rem;
+  border-radius: 0.67rem;
+  box-shadow: 0 2px 8px #f5e48633;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.23s;
+}
+.laps li:hover {
+  background: #ffe790;
+  color: #866700;
+}
+
+footer {
+  color: #fffbe6;
+  text-align: center;
+  font-size: 1.10rem;
+  margin-top: 36px;
+  letter-spacing: 1px;
+  width: 100vw;
+  bottom: 14px;
+  left: 0;
+  position: fixed;
+  z-index: 99;
+  pointer-events: none;
+}

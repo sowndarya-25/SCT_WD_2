@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Gold Vintage Stopwatch</title>
+  <link rel="stylesheet" href="stopwatch.css">
+</head>
+<body>
+  <div class="stopwatch-container">
+    <div class="stopwatch-outer">
+        <div class="background-image"></div>
+      <div class="stopwatch-crown"></div>
+      <div class="stopwatch-title">Stopwatch</div>
+      <div class="stopwatch-inner">
+        <div class="stopwatch-display" id="display">00:00:00.00</div>
+        <div class="stopwatch-controls">
+          <button id="start">Start</button>
+          <button id="pause" disabled>Pause</button>
+          <button id="reset" disabled>Reset</button>
+          <button id="lap" disabled>Lap</button>
+        </div>
+        <ul class="laps" id="laps"></ul>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>Stay on track,every moment matters❤ </p>
+  </footer>
+  <script src="stopwatch.js"></script>
+</body>
+</html>
